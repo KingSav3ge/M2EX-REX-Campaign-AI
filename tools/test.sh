@@ -12,4 +12,6 @@ for eng in m2ex rex; do
 done
 "$SQ" tests/test_all.nut || { echo "TESTS FAILED"; rc=1; }
 "$SQ" tests/test_dist.nut || { echo "TESTS FAILED (dist)"; rc=1; }
+"$SQ" tests/test_watch.nut || { echo "TESTS FAILED (watch)"; rc=1; }
+$PY tests/test_lab.py || { echo "TESTS FAILED (lab)"; rc=1; }
 exit $rc

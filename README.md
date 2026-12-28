@@ -61,6 +61,11 @@ From other scripts:
 `SQ=<a Quirrel interpreter> sh tools/test.sh` bundles the example, compiles it and runs the mock tests. I used a small
 host of my own, which isn't included. Other interpreters are untried.
 
+The tests need Python 3.9 or newer too.
+
+To play whole campaigns in the real game, with AI2 and without, and compare them, see [docs/twex.md](docs/twex.md). It
+needs TWEX, a separate program.
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Use it as you please and keep the licence notice. Credits are in [CREDITS.md](CREDITS.md).

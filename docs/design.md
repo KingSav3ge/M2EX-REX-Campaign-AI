@@ -6,7 +6,7 @@ One shared core, one adapter per engine, one data pack per mod. `tools/bundle.py
     adapters/    m2ex (working), rex (stub)
     packs/       base_game: the example pack
     dist/        the example, ready to copy
-    tools/       bundle.py, pack_common.py (default rules, pack checks), test.sh
+    tools/       bundle.py, pack_common.py (default rules, pack checks), test.sh, lab.py (campaigns with TWEX: twex.md)
     tests/       a mock engine and the tests
 
 ## Data pack (`pack.json`)
